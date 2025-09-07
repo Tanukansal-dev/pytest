@@ -27,5 +27,4 @@ def test_login(browser_setup):
     assert driver.current_url=="https://opensource-demo.orangehrmlive.com/web/index.php/auth/login"
     print(driver.current_url)
 
-
-
+    print(driver.title)
